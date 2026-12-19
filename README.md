@@ -1,2 +1,2 @@
 # Project-Of-Power-PI
-project for "global_air_quality_data_10000"
+This project measures air quality in various locations around the world, helping us identify the best places to live globally in terms of air quality.
